@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat, Pixelify_Sans } from "next/font/google";
 import Script from "next/script";
+import { BackgroundVideo } from "@/components/BackgroundVideo";
 import { CursorTrailEffect } from "@/components/CursorTrailEffect";
 import "./globals.css";
 
@@ -75,14 +76,7 @@ export default function RootLayout({
         <CursorTrailEffect />
 
         {/* flying toasters video (black knocked out via screen blend against the gradient) */}
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="pointer-events-none fixed inset-0 z-[1] h-screen w-screen object-cover mix-blend-screen"
-          src="/assets/images/pd2ty6yko3i71.mp4"
-        />
+        <BackgroundVideo src="/assets/images/pd2ty6yko3i71.mp4" />
 
         <Script src="/taskbar.js" strategy="afterInteractive" />
         <vics-taskbar
