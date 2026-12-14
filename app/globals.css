@@ -17,6 +17,13 @@
   }
 }
 
+/* Respect the OS "reduce motion" setting: hold sparkles still at full size. */
+@media (prefers-reduced-motion: reduce) {
+  .sparkle {
+    animation: none !important;
+  }
+}
+
 .scrollbody {
   scrollbar-width: thin;
   scrollbar-color: #e45e96 #fbd0ca;

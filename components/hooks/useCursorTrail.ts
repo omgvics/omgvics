@@ -61,8 +61,10 @@ export function useCursorTrail(options: UseCursorTrailOptions = {}) {
     if (disabled) return;
 
     let lastSpawn = 0;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
     const handleMove = (e: MouseEvent) => {
+      if (reducedMotion.matches) return; // respect the OS "reduce motion" setting
       const now = Date.now();
       if (now - lastSpawn < throttleMs) return; // throttle: skip this frame
       lastSpawn = now;

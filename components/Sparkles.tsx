@@ -5,7 +5,7 @@ export function Sparkles() {
   return (
     <>
       <div
-        className="pointer-events-none absolute bg-[#e45e96]"
+        className="sparkle pointer-events-none absolute bg-[#e45e96]"
         style={{
           left: 1288,
           top: 150,
@@ -16,7 +16,7 @@ export function Sparkles() {
         }}
       />
       <div
-        className="pointer-events-none absolute bg-[#e45e96]"
+        className="sparkle pointer-events-none absolute bg-[#e45e96]"
         style={{
           left: 1326,
           top: 196,
